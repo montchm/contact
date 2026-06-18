@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-    <title>Your Name | Aeronautical Tech Contact</title>
-    <meta name="description" content="Mitchell Montchalin - The Drone Enthusiast">
-    
+    <title>Mitchell Montchalin | Aeronautical Tech Contact</title>
+    <meta name="description" content="Mitchell Montchalin - Technology Consultant | Drones & Automation">
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
     <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
-    
+
     <style>
         :root {
             --bg-primary: #020617;
@@ -35,31 +35,32 @@
             color: var(--text-primary);
             overflow-x: hidden;
             min-height: 100vh;
+            min-height: 100dvh;
         }
 
         h1, h2, h3 {
             font-family: 'Space Grotesk', sans-serif;
         }
 
-        .sky-gradient {
+       .sky-gradient {
             background: radial-gradient(ellipse at top center, #1e3a8a 0%, #0f172a 50%, #020617 100%);
             position: relative;
         }
 
-        .sky-gradient::before {
+       .sky-gradient::before {
             content: '';
             position: absolute;
             top: 0;
             left: 0;
             right: 0;
             bottom: 0;
-            background: 
+            background:
                 radial-gradient(circle at 20% 20%, rgba(56, 189, 248, 0.12) 0%, transparent 40%),
                 radial-gradient(circle at 80% 60%, rgba(139, 92, 246, 0.08) 0%, transparent 40%);
             pointer-events: none;
         }
 
-        .glass-card {
+       .glass-card {
             background: var(--glass-bg);
             backdrop-filter: blur(20px);
             -webkit-backdrop-filter: blur(20px);
@@ -84,37 +85,37 @@
             100% { transform: scale(1.5); opacity: 0; }
         }
 
-        .floating {
+       .floating {
             animation: float 4s ease-in-out infinite;
         }
 
-        .plane-fly {
+       .plane-fly {
             animation: fly-across 20s linear infinite;
         }
 
-        .drone-fly {
+       .drone-fly {
             animation: fly-across 25s linear infinite 8s;
         }
 
-        .gradient-text {
+       .gradient-text {
             background: linear-gradient(135deg, var(--accent-blue), var(--accent-cyan), var(--accent-violet));
             -webkit-background-clip: text;
             -webkit-text-fill-color: transparent;
             background-clip: text;
         }
 
-        .btn-contact {
+       .btn-contact {
             min-height: 56px;
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
             position: relative;
             overflow: hidden;
         }
 
-        .btn-contact:active {
+       .btn-contact:active {
             transform: scale(0.97);
         }
 
-        .btn-contact::before {
+       .btn-contact::before {
             content: '';
             position: absolute;
             top: 50%;
@@ -127,22 +128,22 @@
             transition: width 0.6s, height 0.6s;
         }
 
-        .btn-contact:active::before {
+       .btn-contact:active::before {
             width: 300px;
             height: 300px;
         }
 
-        .social-link {
+       .social-link {
             min-width: 56px;
             min-height: 56px;
             transition: all 0.3s ease;
         }
 
-        .social-link:active {
+       .social-link:active {
             transform: scale(0.95);
         }
 
-        .status-ring {
+       .status-ring {
             position: absolute;
             width: 100%;
             height: 100%;
@@ -159,12 +160,12 @@
     </style>
 </head>
 <body class="antialiased">
-    
+
     <!-- Animated Background Elements -->
     <div class="fixed inset-0 overflow-hidden pointer-events-none z-0">
         <div class="plane-fly absolute top-[10%]">
             <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="rgba(56, 189, 248, 0.3)" stroke-width="1.5">
-                <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 11l-2 2.5L5 16l-.3 1c0 .5.3.9.8 1l1 .3 2.5-2 2.5 5.5c.3.4.8.5 1.3.3l.5-.3c.4-.2.6-.6.5-1.1L11 13l8.2 5.8c.5.3 1.2.4 1.6-.1l.3-.5c.2-.4.1-.9-.3-1.1z"/>
+                <path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1.3 1.3L9 11l-2 2.5L5 16l-.3 1c0.5.3.9.8 1l1.3 2.5-2 2.5 5.5c.3.4.8.5 1.3.3l.5-.3c.4-.2.6-.6.5-1.1L11 13l8.2 5.8c.5.3 1.2.4 1.6-.1l.3-.5c.2-.4.1-.9-.3-1.1z"/>
             </svg>
         </div>
         <div class="drone-fly absolute top-[30%]">
@@ -180,9 +181,9 @@
     </div>
 
     <!-- Main Container -->
-    <main class="sky-gradient min-h-screen flex items-center justify-center p-4 sm:p-6 relative z-10">
+    <main class="sky-gradient min-h-screen flex items-start justify-center p-4 sm:p-6 pt-8 sm:pt-12 pb-8 relative z-10 overflow-y-auto">
         <div class="w-full max-w-md mx-auto">
-            
+
             <!-- Profile Card -->
             <div class="glass-card rounded-3xl p-6 sm:p-8 mb-6">
                 <!-- Avatar with Status -->
@@ -196,15 +197,15 @@
                             <i data-lucide="check" class="w-4 h-4 text-white"></i>
                         </div>
                     </div>
-                    
+
                     <!-- EDIT: Your Name -->
                     <h1 class="text-2xl sm:text-3xl font-bold mb-2">Mitchell Montchalin</h1>
-                    
+
                     <!-- EDIT: Your Title -->
                     <p class="text-sm sm:text-base gradient-text font-semibold mb-3">
-                        Technology consultant
+                        Technology Consultant
                     </p>
-                    
+
                     <!-- EDIT: Your Tagline -->
                     <p class="text-sm text-slate-400 leading-relaxed px-4">
                         Here to Hype you up, because the sky is the limit.
@@ -231,7 +232,7 @@
             <!-- Contact Actions -->
             <div class="space-y-3 mb-6">
                 <!-- EDIT: Phone Number -->
-                <a href="tel:+15551234567" class="btn-contact glass-card rounded-2xl p-4 flex items-center gap-4 active:bg-sky-500/20">
+                <a href="tel:+15413049769" class="btn-contact glass-card rounded-2xl p-4 flex items-center gap-4 active:bg-sky-500/20">
                     <div class="w-12 h-12 rounded-xl bg-sky-500/20 flex items-center justify-center flex-shrink-0">
                         <i data-lucide="phone" class="w-6 h-6 text-sky-400"></i>
                     </div>
@@ -243,7 +244,7 @@
                 </a>
 
                 <!-- EDIT: Email -->
-                <a href="mailto:alex@aerotech.com" class="btn-contact glass-card rounded-2xl p-4 flex items-center gap-4 active:bg-violet-500/20">
+                <a href="mailto:mitchm32@hotmail.com" class="btn-contact glass-card rounded-2xl p-4 flex items-center gap-4 active:bg-violet-500/20">
                     <div class="w-12 h-12 rounded-xl bg-violet-500/20 flex items-center justify-center flex-shrink-0">
                         <i data-lucide="mail" class="w-6 h-6 text-violet-400"></i>
                     </div>
@@ -255,7 +256,7 @@
                 </a>
 
                 <!-- EDIT: WhatsApp -->
-                <a href="https://wa.me/15551234567" class="btn-contact glass-card rounded-2xl p-4 flex items-center gap-4 active:bg-emerald-500/20">
+                <a href="https://wa.me/15413049769" class="btn-contact glass-card rounded-2xl p-4 flex items-center gap-4 active:bg-emerald-500/20">
                     <div class="w-12 h-12 rounded-xl bg-emerald-500/20 flex items-center justify-center flex-shrink-0">
                         <i data-lucide="message-circle" class="w-6 h-6 text-emerald-400"></i>
                     </div>
@@ -281,37 +282,37 @@
                     <a href="https://linkedin.com/in/yourprofile" class="social-link glass-card rounded-xl flex items-center justify-center active:bg-sky-500/20" aria-label="LinkedIn">
                         <i data-lucide="linkedin" class="w-6 h-6 text-sky-400"></i>
                     </a>
-                    
+
                     <!-- EDIT: Instagram URL -->
                     <a href="https://instagram.com/hundredairesociety" class="social-link glass-card rounded-xl flex items-center justify-center active:bg-pink-500/20" aria-label="Instagram">
                         <i data-lucide="instagram" class="w-6 h-6 text-pink-400"></i>
                     </a>
-                    
+
                     <!-- EDIT: Twitter/X URL -->
                     <a href="https://twitter.com/hundredairesociety" class="social-link glass-card rounded-xl flex items-center justify-center active:bg-slate-500/20" aria-label="Twitter">
                         <i data-lucide="twitter" class="w-6 h-6 text-slate-300"></i>
                     </a>
-                    
+
                     <!-- EDIT: YouTube URL -->
                     <a href="https://youtube.com/hundredairesociety" class="social-link glass-card rounded-xl flex items-center justify-center active:bg-red-500/20" aria-label="YouTube">
                         <i data-lucide="youtube" class="w-6 h-6 text-red-400"></i>
                     </a>
-                    
+
                     <!-- EDIT: GitHub URL -->
                     <a href="https://github.com/montchm" class="social-link glass-card rounded-xl flex items-center justify-center active:bg-slate-500/20" aria-label="GitHub">
                         <i data-lucide="github" class="w-6 h-6 text-slate-300"></i>
                     </a>
-                    
+
                     <!-- EDIT: Website URL -->
-                    <a href="https://yourwebsite.com" class="social-link glass-card rounded-xl flex items-center justify-center active:bg-violet-500/20" aria-label="Website">
+                    <a href="https://montchm.github.io/pendletonlocal" class="social-link glass-card rounded-xl flex items-center justify-center active:bg-violet-500/20" aria-label="Website">
                         <i data-lucide="globe" class="w-6 h-6 text-violet-400"></i>
                     </a>
-                    
+
                     <!-- EDIT: Drone Portfolio URL -->
                     <a href="https://yourportfoliodrones.com" class="social-link glass-card rounded-xl flex items-center justify-center active:bg-cyan-500/20" aria-label="Drone Portfolio">
                         <i data-lucide="video" class="w-6 h-6 text-cyan-400"></i>
                     </a>
-                    
+
                     <!-- EDIT: Calendar/Booking URL -->
                     <a href="https://calendly.com/yourprofile" class="social-link glass-card rounded-xl flex items-center justify-center active:bg-emerald-500/20" aria-label="Book Meeting">
                         <i data-lucide="calendar" class="w-6 h-6 text-emerald-400"></i>
@@ -325,18 +326,6 @@
             </p>
         </div>
     </main>
-
-    <!-- Hidden vCard Data for Save Contact -->
-    <div id="vcard-data" class="hidden">
-        BEGIN:VCARD
-        VERSION:3.0
-        FN:Mitchell Montchalin
-        TITLE:Technology Consultant
-        TEL;TYPE=CELL:+15413049769
-        EMAIL:montchm@eou.edu
-        URL:https://montchm.github.io/pendletonlocal
-        END:VCARD
-    </div>
 
     <script>
         lucide.createIcons();
@@ -368,7 +357,7 @@ END:VCARD`;
             const originalHTML = btn.innerHTML;
             btn.innerHTML = '<i data-lucide="check" class="w-6 h-6 text-white"></i><span class="font-semibold text-white">Saved!</span>';
             lucide.createIcons();
-            
+
             setTimeout(() => {
                 btn.innerHTML = originalHTML;
                 lucide.createIcons();
@@ -377,9 +366,8 @@ END:VCARD`;
 
         // Prevent horizontal scroll on mobile
         document.addEventListener('touchmove', function(e) {
-            if (e.scale !== 1) { e.preventDefault(); }
+            if (e.scale!== 1) { e.preventDefault(); }
         }, { passive: false });
     </script>
-<script>(function(){document.addEventListener("click",function(e){var a=e.target.closest("[data-product-id]");if(!a)return;e.preventDefault();var pid=a.getAttribute("data-product-id");if(pid)parent.postMessage({type:"ecto-artifact-link-click",productId:pid},"*")})})();</script>
 </body>
 </html>
